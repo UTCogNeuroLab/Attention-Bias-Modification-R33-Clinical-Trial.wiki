@@ -1,9 +1,12 @@
 Welcome to the Attention-Bias-Modification-R33-Clinical-Trial wiki!
 
 
-## **BIDS-aps**
+## **BIDS-aps**. 
+  
+BIDS-app typically require [Docker](docker.com) if they are being run on a local computer, or Singularity if they are being run on [TACC](https://www.tacc.utexas.edu).  
+
 ### MRIQC 
-Quality Control - used to quality motion in functional MRI data.  
+Quality Control - used to quantify the amount of motion in functional MRI data.  
 https://mriqc.readthedocs.io/en/stable/
 
 To run QC on an individual subject:  
