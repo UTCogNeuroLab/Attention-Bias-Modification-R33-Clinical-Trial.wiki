@@ -27,3 +27,9 @@ Insert this code into terminal:
 ### XCP
 Used to process fMRI data, picks up where fMRIprep left off.   
 https://xcpengine.readthedocs.io
+Run on TACC in scratch directory. 
+
+XCP needs a Design file, and a Cohort file. 
+The Design file specifies the processes that XCP will perform on the data. 
+The Cohort file lists all of the participants that the design file will apply the jobs to. 
+ 
