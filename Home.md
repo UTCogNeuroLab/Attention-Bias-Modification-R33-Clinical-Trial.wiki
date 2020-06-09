@@ -41,5 +41,3 @@ Insert this code into terminal:
 
 An example slurm job script is below: 
 
-### FreeSurfer Wiki Info
-[Click Here]
