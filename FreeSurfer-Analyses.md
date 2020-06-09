@@ -1,3 +1,4 @@
+# Freesurfer Analysis
 Free Surfer Analyses are carried out using FMRIprep: https://fmriprep.readthedocs.io/en/stable/
 
 
@@ -10,17 +11,25 @@ participant -w /Volumes/psybrain/R33/fsworkdir \
 --participant_label 1****
 `
 ***
+# Group Summary
+
 To create the group summary stats for cortical and subcortical volumes
 
-cd to freesuerfer directory: 
+Change the current working directory to the freesurfer directory: 
 
 `cd /Volumes/psybrain/R33/freesurfer/freesurfer`
 
-export the subjects dir:
+Export the subjects dir:
 
 `export SUBJECTS_DIR=/Volumes/psybrain/R33/freesurfer/freesurfer/`
 
-run free surfer command:
+Run freesurfer commands:
 
 `/Applications/freesurfer/bin/asegstats2table --subjectsfile subjectlist.txt --tablefile R33_asegstats2table.txt
+`
+
+`/Applications/freesurfer/bin/aparcstats2table --subjectsfile subjectlist.txt --hemi rh --tablefile R33_aparcstats2table_righthemi.txt
+`
+
+`/Applications/freesurfer/bin/aparcstats2table --subjectsfile subjectlist.txt --hemi lh --tablefile R33_aparcstats2table_lefthemi.txt
 `
